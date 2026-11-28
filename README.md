@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「如果分手的恋人还能做朋友，要不从没爱过，要不还在爱着。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「人在直面恐惧的时候，自身的灵魂将会受到考验。降生于这世界，究竟有何所求，要成何事，其本性会暴露无遗。」</i></div><!-- QUOTE:END -->
