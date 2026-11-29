@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「活在只承认实力的世界，可能的确是布满靳棘。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「用你的笑容去改变这个世界，别让这个世界改变了你的笑容。」</i></div><!-- QUOTE:END -->
