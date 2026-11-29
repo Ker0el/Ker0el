@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「我为什么一定要向三次元的女生表白。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「活在只承认实力的世界，可能的确是布满靳棘。」</i></div><!-- QUOTE:END -->
