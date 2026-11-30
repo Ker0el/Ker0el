@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「感情久了，就不是爱了，而是依赖。然后当失去时，那并不是痛，而是不舍。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「何人懂我心中寒？何人看穿我无言？」</i></div><!-- QUOTE:END -->
