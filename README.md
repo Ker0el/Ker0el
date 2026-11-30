@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「用你的笑容去改变这个世界，别让这个世界改变了你的笑容。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「感情久了，就不是爱了，而是依赖。然后当失去时，那并不是痛，而是不舍。」</i></div><!-- QUOTE:END -->
