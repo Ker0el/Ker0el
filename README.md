@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「何人懂我心中寒？何人看穿我无言？」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「在记忆深处里，自己，早已经不存在了。」</i></div><!-- QUOTE:END -->
