@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「在记忆深处里，自己，早已经不存在了。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「我们每天度过的称之为日常的生活，其实是一个个奇迹的连续也说不定。」</i></div><!-- QUOTE:END -->
