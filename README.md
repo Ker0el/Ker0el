@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「我们每天度过的称之为日常的生活，其实是一个个奇迹的连续也说不定。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「不能逃避，不能逃避，不能逃避，不能逃避⋯⋯」</i></div><!-- QUOTE:END -->
