@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「不能逃避，不能逃避，不能逃避，不能逃避⋯⋯」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「放弃也是需要勇气的。」</i></div><!-- QUOTE:END -->
