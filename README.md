@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「悲哀的不是不能复仇，而是不能在仇恨中活出自己。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「君子可寓意于物，但不可留意于物。」</i></div><!-- QUOTE:END -->
