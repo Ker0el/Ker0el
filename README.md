@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「再没有什么比幸福的回忆更妨碍幸福的了。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「悲哀的不是不能复仇，而是不能在仇恨中活出自己。」</i></div><!-- QUOTE:END -->
