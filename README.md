@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「喜欢你，因为我喜欢你，比世界上的任何一个人都喜欢你。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「心专才能绣得花，心静才能织得麻」</i></div><!-- QUOTE:END -->
