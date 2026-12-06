@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「重要的不是治愈，而是带着病痛活下去」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「强大的信念能够超越计算！」</i></div><!-- QUOTE:END -->
