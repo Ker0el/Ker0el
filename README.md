@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「心是最大的骗子，别人能骗你一时，而它却能骗你一辈子」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「谢谢你，如果没有这样的你，我将不复存在。」</i></div><!-- QUOTE:END -->
