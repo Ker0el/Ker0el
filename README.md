@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「强大的信念能够超越计算！」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「心是最大的骗子，别人能骗你一时，而它却能骗你一辈子」</i></div><!-- QUOTE:END -->
