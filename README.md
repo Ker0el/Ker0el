@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「光芒是不可能照遍所有的地方的，有光的地方就一定有影子。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「回到一个人的宫殿，又重新沉入无尽的追悔，我越来越明白，不可能的，失去的再也不可能找回来了」</i></div><!-- QUOTE:END -->
