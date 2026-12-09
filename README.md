@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「回到一个人的宫殿，又重新沉入无尽的追悔，我越来越明白，不可能的，失去的再也不可能找回来了」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「男人就应该保持冷静，沸腾的水只会被蒸发掉。」</i></div><!-- QUOTE:END -->
