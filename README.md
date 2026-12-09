@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「男人就应该保持冷静，沸腾的水只会被蒸发掉。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「无数个小小的选择，慢慢地指向同一个方向。看起来有很多可能，最后却只得一个答案。」</i></div><!-- QUOTE:END -->
