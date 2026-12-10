@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「无数个小小的选择，慢慢地指向同一个方向。看起来有很多可能，最后却只得一个答案。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「我会继续等着你，就算是一万二千年。」</i></div><!-- QUOTE:END -->
