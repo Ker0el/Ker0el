@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「我会继续等着你，就算是一万二千年。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「我讨厌放弃，没有任何理由！」</i></div><!-- QUOTE:END -->
