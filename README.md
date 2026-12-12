@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「我讨厌放弃，没有任何理由！」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「是鸣人改变了我！是鸣人的笑脸拯救了我！所以，如果是为了保护鸣人，就算死，我也无可畏惧，因为我，最喜欢鸣人了。」</i></div><!-- QUOTE:END -->
