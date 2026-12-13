@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「夕阳，将世界像血一样染红了的，太阳的最终宿命，我还可以看多少次，这种悲哀的天色。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「我觉得你很幸福，因为你可以选择爱我或不爱我，而我只能选择爱你或更爱你。」</i></div><!-- QUOTE:END -->
