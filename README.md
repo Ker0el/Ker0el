@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「都无所谓，这就是我的生存方式。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「人生是没有正确答案的，也就是说，人生只有错误。」</i></div><!-- QUOTE:END -->
