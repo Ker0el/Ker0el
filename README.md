@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「人生是没有正确答案的，也就是说，人生只有错误。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「如果一个人很慷慨，那他就必须把自己的慷慨表现得充满感情」</i></div><!-- QUOTE:END -->
