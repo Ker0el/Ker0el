@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「翼，唯有飞翔才能成长；拳，唯有战斗才能坚强；心，经历了抉择，忘却了迷茫」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「最终只会被他和她们当做方便好用的交流素材，快乐的使用着。」</i></div><!-- QUOTE:END -->
