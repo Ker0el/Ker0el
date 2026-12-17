@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「每一次与老朋友的偶遇，都是在邂逅当年的自己。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「翼，唯有飞翔才能成长；拳，唯有战斗才能坚强；心，经历了抉择，忘却了迷茫」</i></div><!-- QUOTE:END -->
