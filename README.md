@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「最终只会被他和她们当做方便好用的交流素材，快乐的使用着。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「在这鸦雀无声的地方集中精力学习吧。」</i></div><!-- QUOTE:END -->
