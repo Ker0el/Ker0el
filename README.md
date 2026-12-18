@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「好红，每当想起你，枫叶就会被染红。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「有形的事物总有一天会消亡不代表有形的事物毫无价值。」</i></div><!-- QUOTE:END -->
