@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「在这鸦雀无声的地方集中精力学习吧。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「好红，每当想起你，枫叶就会被染红。」</i></div><!-- QUOTE:END -->
