@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「最爱的是什么，要等失去了以后才知道。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「我们奢望完美的爱情，就像期待一双限量版的高跟鞋，只是常常会忘记，再珍贵的限量版也可能不是唯一。」</i></div><!-- QUOTE:END -->
