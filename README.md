@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「我们奢望完美的爱情，就像期待一双限量版的高跟鞋，只是常常会忘记，再珍贵的限量版也可能不是唯一。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「就算明白得知真相后会让自己变得不幸，但人们还是会想要去追寻呢……」</i></div><!-- QUOTE:END -->
