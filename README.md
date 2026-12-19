@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「人生如戏，导演是自己。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「最远的旅行，是从自己的身体到自己的心，是从一个人的心到另一个人的心。」</i></div><!-- QUOTE:END -->
