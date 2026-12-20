@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「就算明白得知真相后会让自己变得不幸，但人们还是会想要去追寻呢……」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「能哭的地方只有厕所和爸爸的怀里。」</i></div><!-- QUOTE:END -->
