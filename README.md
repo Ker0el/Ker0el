@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「能哭的地方只有厕所和爸爸的怀里。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「个人喜好之类，有时候只有自己才知道。」</i></div><!-- QUOTE:END -->
