@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「个人喜好之类，有时候只有自己才知道。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「恶的动机，不过是对正义的反感罢了。」</i></div><!-- QUOTE:END -->
