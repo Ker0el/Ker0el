@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「像我这种牛人，想找个人佩服一下的时候我就去照镜子。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「懂得认输是非常重要的，不尝到失败的不甘，也就不会明白跌倒后怎么爬起来，更不可能再向前迈进。」</i></div><!-- QUOTE:END -->
