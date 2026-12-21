@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「我始终相信，在这个世界上，一定有另一个自己，在做着我不敢做的事，在过着我想过的生活。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「没有任何事情会无缘由地突然发生，你之所以认为它是突然发生只是因为你没有看到它发生的过程罢了。」</i></div><!-- QUOTE:END -->
