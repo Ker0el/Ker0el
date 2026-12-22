@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「无论你如何渴望过去，那里都没有你的未来啊！」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「即使你改变了过程，也改不了结果。」</i></div><!-- QUOTE:END -->
