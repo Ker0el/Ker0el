@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「其实世界上没有那么多的如果，有时候，我们一瞬间失去的东西就是永恒。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「无论你如何渴望过去，那里都没有你的未来啊！」</i></div><!-- QUOTE:END -->
