@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「懂得认输是非常重要的，不尝到失败的不甘，也就不会明白跌倒后怎么爬起来，更不可能再向前迈进。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「其实世界上没有那么多的如果，有时候，我们一瞬间失去的东西就是永恒。」</i></div><!-- QUOTE:END -->
