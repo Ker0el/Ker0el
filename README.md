@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「任何人都可以变得狠毒，只要你经历过嫉妒。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「总有一天一定会……有站在你身边与你展望着同样的未来的伙伴出现。」</i></div><!-- QUOTE:END -->
