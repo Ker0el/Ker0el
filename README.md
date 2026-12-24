@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「令人怀念的声音，是在呼唤我吗？」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「人生总有许多意，握在手里的风筝，也会突然断了线。」</i></div><!-- QUOTE:END -->
