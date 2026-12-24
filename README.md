@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「不吃饭则饥，不读书则愚」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「令人怀念的声音，是在呼唤我吗？」</i></div><!-- QUOTE:END -->
