@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「总有一天一定会……有站在你身边与你展望着同样的未来的伙伴出现。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「不吃饭则饥，不读书则愚」</i></div><!-- QUOTE:END -->
