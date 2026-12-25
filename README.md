@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「美丽的不是这个世界，而是看世界的你的眼神。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「虽然结局很悲惨，但只要过程中没有半点瑕疵，就根本没有必要去奢求。」</i></div><!-- QUOTE:END -->
