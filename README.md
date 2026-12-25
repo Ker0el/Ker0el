@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「人生总有许多意，握在手里的风筝，也会突然断了线。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「被质疑的时候，才是证明自己的好机会啊。」</i></div><!-- QUOTE:END -->
