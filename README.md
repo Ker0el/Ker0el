@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「被质疑的时候，才是证明自己的好机会啊。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「美丽的不是这个世界，而是看世界的你的眼神。」</i></div><!-- QUOTE:END -->
