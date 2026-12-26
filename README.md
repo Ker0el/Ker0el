@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「只有一个人在旅行时，才听得到自己的声音，它会告诉你，这世界比想象中的宽阔。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「人生只有一次，所以按照自己的意愿，努力活下去！」</i></div><!-- QUOTE:END -->
