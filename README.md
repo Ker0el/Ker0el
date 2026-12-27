@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「失去故土的花朵，回不去，却也离不开。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「瞄准还不是射中，起跑还不算到达」</i></div><!-- QUOTE:END -->
