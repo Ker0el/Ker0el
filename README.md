@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「人会老去、花会衰败，但花开罢一季又一季，人却再也不会归来。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「世界は恋に落ちている。」</i></div><!-- QUOTE:END -->
