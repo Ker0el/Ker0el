@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「世界は恋に落ちている。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「有时语言就像把利刃，使用不当，就会成为凶器。」</i></div><!-- QUOTE:END -->
