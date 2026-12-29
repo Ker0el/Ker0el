@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「不自弃者天不弃。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「人总有一天都会死的，但正因为生命是有限的，才能够欢喜和悲伤。」</i></div><!-- QUOTE:END -->
