@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「人的记忆本来就是暧昧的，不值得信任。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「(눈_눈)」</i></div><!-- QUOTE:END -->
