@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「无意义的理想,迟早会在现实面前崩溃。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「仿佛叶公好龙一般。隔岸观火地单恋着。」</i></div><!-- QUOTE:END -->
