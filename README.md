@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「仿佛叶公好龙一般。隔岸观火地单恋着。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「人看不到现实的本来面目。只能看到想看的、想拥有的现实。」</i></div><!-- QUOTE:END -->
