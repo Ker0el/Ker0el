@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「不曾得到，谈何放下。既已得到，又如何放下。」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「无意义的理想,迟早会在现实面前崩溃。」</i></div><!-- QUOTE:END -->
