@@ -1,5 +1,7 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=2000&color=7C8CA0&center=true&vCenter=true&width=500&lines=Hello,+I'm+Star+%F0%9F%91%8B;Game+Developer" alt="Typing SVG" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:16203a,50:2b4162,100:5b7db1&amp;height=170&amp;section=header&amp;text=Star&amp;fontSize=44&amp;fontColor=ffffff&amp;fontAlignY=40&amp;desc=Game%20Developer%20%C2%B7%20Reverse%20Engineer%20%C2%B7%20Web%20Security&amp;descAlignY=60&amp;descSize=16" width="100%" alt="Star" />
+
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=2000&color=7C9CC4&center=true&vCenter=true&width=620&lines=Hello,+I'm+Star+%F0%9F%91%8B;Game+Developer+%C2%B7+Reverse+Engineer;Web+Security+%C2%B7+Black-Box+Pentest+%C2%B7+SRC+Hunting" alt="Typing SVG" />
 
   <br/>
 
@@ -12,41 +14,32 @@
 
 ### :bust_in_silhouette: About
 
-> :video_game: 游戏开发者 · 软件逆向工程师 · Web安全爱好者
+> :video_game: 游戏开发者 · 软件逆向工程师 · Web 安全爱好者
+>
+> :shield: Web 渗透测试 · 黑盒渗透 · SRC 漏洞挖掘
 >
 > :video_game: Game Developer · Reverse Engineer · Web Security Enthusiast
-
----
-
-### :bar_chart: GitHub Stats
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ker0el&theme=tokyonight" alt="Profile Details" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ker0el&theme=tokyonight" alt="Repos per Language" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Ker0el&theme=tokyonight" alt="Most Commit Language" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Ker0el&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ker0el&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
-</p>
+>
+> :shield: Web Pentest · Black-Box Pentesting · SRC Hunting
 
 ---
 
 ### :hammer_and_wrench: Stack
 
 <p align="center">
+  <b>Game &amp; 3D</b><br/>
   <img src="https://img.shields.io/badge/Unreal_Engine-0E1128?style=flat-square&logo=unrealengine&logoColor=white" />
   <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" />
   <img src="https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white" />
   <img src="https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white" />
-  <br/>
+  <img src="https://img.shields.io/badge/Houdini-FF4713?style=flat-square" />
+  <img src="https://img.shields.io/badge/Substance_3D-FF5C00?style=flat-square" />
+  <img src="https://img.shields.io/badge/Gaea-4CAF50?style=flat-square" />
+  <img src="https://img.shields.io/badge/EmberGen-FF6B35?style=flat-square" />
+</p>
+
+<p align="center">
+  <b>Languages</b><br/>
   <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
   <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
@@ -54,7 +47,10 @@
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
   <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" />
-  <br/>
+</p>
+
+<p align="center">
+  <b>Tools</b><br/>
   <img src="https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
   <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
@@ -66,17 +62,46 @@
 
 ---
 
-### :star2: Featured Projects
+### :shield: Security &amp; Pentest
 
-| Project | Description |
-| :--- | :--- |
-| **[UnrealEngine-Chinese](https://github.com/Ker0el/UnrealEngine-Chinese)** <br/> <img src="https://img.shields.io/github/stars/Ker0el/UnrealEngine-Chinese?style=flat-square&color=a0a0a0&logo=github" /> <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" /> | 虚幻引擎 5.0–5.9 编辑器中文汉化插件，蓝图 / 材质 / Niagara 节点与界面中文化，支持中英切换与双语搜索 |
-| **[StarryVT](https://github.com/Ker0el/StarryVT)** <br/> <img src="https://img.shields.io/github/stars/Ker0el/StarryVT?style=flat-square&color=a0a0a0&logo=github" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> | 星译 · AI 视频翻译工具：视频转中文字幕 + AI 中文配音 + 烧录成片，支持 MCP 调用 |
-| **[qqt-bun6](https://github.com/Ker0el/qqt-bun6)** <br/> <img src="https://img.shields.io/github/stars/Ker0el/qqt-bun6?style=flat-square&color=a0a0a0&logo=github" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /> | QQ堂 · 星空复刻版 —— 浏览器直接玩的网页版，支持 2–8 人实时联机 |
-| **[Houdini-zh](https://github.com/Ker0el/Houdini-zh)** <br/> <img src="https://img.shields.io/github/stars/Ker0el/Houdini-zh?style=flat-square&color=a0a0a0&logo=github" /> | Houdini 22 界面文案中英对照词条库（46,812 条） |
-| **[StarRain-UE-Plugin](https://github.com/Ker0el/StarRain-UE-Plugin)** <br/> <img src="https://img.shields.io/github/stars/Ker0el/StarRain-UE-Plugin?style=flat-square&color=a0a0a0&logo=github" /> <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" /> | 星雨 · UE5 物理散布与场景布局插件，让物体自然坠落、碰撞、堆叠 |
-| **[Materialize-CN](https://github.com/Ker0el/Materialize-CN)** <br/> <img src="https://img.shields.io/github/stars/Ker0el/Materialize-CN?style=flat-square&color=a0a0a0&logo=github" /> | Materialize 1.78 简体中文汉化补丁，不修改原程序任何文件 |
+<p align="center">
+  <img src="https://img.shields.io/badge/Web_%E6%B8%97%E9%80%8F%E6%B5%8B%E8%AF%95-0F766E?style=flat-square&logo=owasp&logoColor=white" />
+  <img src="https://img.shields.io/badge/%E9%BB%91%E7%9B%92%E6%B8%97%E9%80%8F-1F2A37?style=flat-square&logo=portswigger&logoColor=white" />
+  <img src="https://img.shields.io/badge/SRC_%E6%BC%8F%E6%B4%9E%E6%8C%96%E6%8E%98-B91C1C?style=flat-square&logo=hackerone&logoColor=white" />
+  <br/>
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white" />
+  <img src="https://img.shields.io/badge/OWASP_ZAP-00549E?style=flat-square&logo=owasp&logoColor=white" />
+  <img src="https://img.shields.io/badge/sqlmap-1F2A37?style=flat-square" />
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=flat-square" />
+  <img src="https://img.shields.io/badge/Nuclei-E91E63?style=flat-square" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Metasploit-2C6EBD?style=flat-square&logo=metasploit&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" />
+  <br/>
+  <img src="https://img.shields.io/badge/Frida-F05033?style=flat-square" />
+  <img src="https://img.shields.io/badge/IDA_Pro-334155?style=flat-square" />
+  <img src="https://img.shields.io/badge/x64dbg-0EA5E9?style=flat-square" />
+  <img src="https://img.shields.io/badge/Ghidra-B91C1C?style=flat-square" />
+  <img src="https://img.shields.io/badge/Hashcat-4B5563?style=flat-square&logo=hashcat&logoColor=white" />
+  <img src="https://img.shields.io/badge/HackerOne-494398?style=flat-square&logo=hackerone&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bugcrowd-F26822?style=flat-square&logo=bugcrowd&logoColor=white" />
+</p>
+
+---
+
+### :bar_chart: GitHub Stats
+
+<p align="center">
+  <img width="49%" src="https://gitcard-studio.creativecode.com.co/api/stats?username=Ker0el&amp;theme=tokyonight&amp;locale=zh" alt="GitHub Stats" />
+  <img width="49%" src="https://gitcard-studio.creativecode.com.co/api/languages?username=Ker0el&amp;theme=tokyonight&amp;locale=zh" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img width="60%" src="https://gitcard-studio.creativecode.com.co/api/top-repos?username=Ker0el&amp;theme=tokyonight&amp;locale=zh" alt="Top Repositories" />
+</p>
 
 ---
 
 <!-- QUOTE:START --><div align="center"><i>「不管对什么事情都不能有先入为主的观念」</i></div><!-- QUOTE:END -->
+
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:16203a,50:2b4162,100:5b7db1&amp;height=120&amp;section=footer" width="100%" alt="" />
