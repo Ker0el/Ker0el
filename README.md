@@ -158,18 +158,5 @@
 
 ---
 
-### :bar_chart: GitHub Stats
-
-<p align="center">
-  <a href="https://github.com/stats-organization/github-stats-extended">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Ker0el&amp;show_icons=true&amp;locale=cn&amp;theme=dark_github" />
-      <img src="https://github-stats-extended.vercel.app/api?username=Ker0el&amp;show_icons=true&amp;locale=cn&amp;theme=light_github" alt="GitHub Stats" />
-    </picture>
-  </a>
-</p>
-
----
-
 
 <!-- QUOTE:START --><div align="center"><i>「不管对什么事情都不能有先入为主的观念」</i></div><!-- QUOTE:END -->
