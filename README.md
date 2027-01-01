@@ -9,7 +9,7 @@
 
 ### :bust_in_silhouette: About
 
-> :video_game: 游戏开发者 · 软件逆向工程师 · Web安全爱好者
+> :video_game: 一只业余的编程爱好者，略懂 游戏开发、逆向破解、Web安全。
 >
 > :video_game: Game Developer · Reverse Engineer · Web Security Enthusiast
 
