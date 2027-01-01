@@ -18,25 +18,89 @@
 ### :hammer_and_wrench: Stack
 
 <p align="center">
+  <b>Game &amp; 3D</b><br/>
   <img src="https://img.shields.io/badge/Unreal_Engine-0E1128?style=flat-square&logo=unrealengine&logoColor=white" />
   <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" />
   <img src="https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white" />
-  <br/>
+  <img src="https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white" />
+</p>
+
+<p align="center">
+  <b>Languages</b><br/>
   <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
   <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <br/>
-  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white" />
-  <img src="https://img.shields.io/badge/OWASP_ZAP-00549E?style=flat-square&logo=owasp&logoColor=white" />
-  <img src="https://img.shields.io/badge/sqlmap-1F2A37?style=flat-square" />
-  <img src="https://img.shields.io/badge/Nmap-4682B4?style=flat-square" />
-  <img src="https://img.shields.io/badge/Nuclei-E91E63?style=flat-square" />
-  <img src="https://img.shields.io/badge/ffuf-7C3AED?style=flat-square" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" />
-  <img src="https://img.shields.io/badge/Metasploit-2C6EBD?style=flat-square&logo=metasploit&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" />
 </p>
 
+<p align="center">
+  <b>Web 黑盒渗透 · SRC</b><br/>
+  <sub>抓包 / 重放</sub><br/>
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white" />
+  <img src="https://img.shields.io/badge/OWASP_ZAP-00549E?style=flat-square&logo=owasp&logoColor=white" />
+  <img src="https://img.shields.io/badge/mitmproxy-3B82F6?style=flat-square" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apifox-F44A45?style=flat-square&logo=apifox&logoColor=white" />
+  <img src="https://img.shields.io/badge/Reqable-4F46E5?style=flat-square" />
+  <img src="https://img.shields.io/badge/Yakit-6C4CF1?style=flat-square" />
+  <br/>
+  <sub>信息收集 / 资产测绘</sub><br/>
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=flat-square" />
+  <img src="https://img.shields.io/badge/masscan-2C3E50?style=flat-square" />
+  <img src="https://img.shields.io/badge/Shodan-E8453C?style=flat-square" />
+  <img src="https://img.shields.io/badge/FOFA-1677FF?style=flat-square" />
+  <img src="https://img.shields.io/badge/Hunter-D93025?style=flat-square" />
+  <img src="https://img.shields.io/badge/Quake-00A870?style=flat-square" />
+  <img src="https://img.shields.io/badge/ZoomEye-0057FF?style=flat-square" />
+  <img src="https://img.shields.io/badge/OneForAll-0EA5E9?style=flat-square" />
+  <img src="https://img.shields.io/badge/subfinder-2E86AB?style=flat-square" />
+  <img src="https://img.shields.io/badge/httpx-4B5563?style=flat-square" />
+  <img src="https://img.shields.io/badge/Katana-7C3AED?style=flat-square" />
+  <img src="https://img.shields.io/badge/WhatWeb-6B7280?style=flat-square" />
+  <img src="https://img.shields.io/badge/EHole-6F42C1?style=flat-square" />
+  <img src="https://img.shields.io/badge/ARL-1F6FEB?style=flat-square" />
+  <img src="https://img.shields.io/badge/dismap-7C3AED?style=flat-square" />
+  <img src="https://img.shields.io/badge/TideFinger-0E7490?style=flat-square" />
+  <img src="https://img.shields.io/badge/urlfinder-0F766E?style=flat-square" />
+  <img src="https://img.shields.io/badge/Phantom-E11D48?style=flat-square" />
+  <br/>
+  <sub>目录 / 参数</sub><br/>
+  <img src="https://img.shields.io/badge/ffuf-7C3AED?style=flat-square" />
+  <img src="https://img.shields.io/badge/dirsearch-0B7285?style=flat-square" />
+  <img src="https://img.shields.io/badge/gobuster-0F766E?style=flat-square" />
+  <img src="https://img.shields.io/badge/feroxbuster-2563EB?style=flat-square" />
+  <img src="https://img.shields.io/badge/wfuzz-6D28D9?style=flat-square" />
+  <img src="https://img.shields.io/badge/Arjun-9333EA?style=flat-square" />
+  <img src="https://img.shields.io/badge/Kiterunner-7C3AED?style=flat-square" />
+  <br/>
+  <sub>漏洞扫描 / 利用</sub><br/>
+  <img src="https://img.shields.io/badge/Nuclei-E91E63?style=flat-square" />
+  <img src="https://img.shields.io/badge/Xray-0EA5E9?style=flat-square" />
+  <img src="https://img.shields.io/badge/Wapiti-0D9488?style=flat-square" />
+  <img src="https://img.shields.io/badge/AWVS-E11D48?style=flat-square" />
+  <img src="https://img.shields.io/badge/Nikto-475569?style=flat-square" />
+  <img src="https://img.shields.io/badge/WPScan-21759B?style=flat-square" />
+  <img src="https://img.shields.io/badge/wafw00f-6D28D9?style=flat-square" />
+  <img src="https://img.shields.io/badge/sqlmap-1F2A37?style=flat-square" />
+  <img src="https://img.shields.io/badge/Dalfox-F43F5E?style=flat-square" />
+  <img src="https://img.shields.io/badge/XSStrike-F97316?style=flat-square" />
+  <img src="https://img.shields.io/badge/Commix-7F1D1D?style=flat-square" />
+  <img src="https://img.shields.io/badge/SSRFmap-DC2626?style=flat-square" />
+  <img src="https://img.shields.io/badge/SSTImap-B91C1C?style=flat-square" />
+  <img src="https://img.shields.io/badge/Metasploit-2C6EBD?style=flat-square&logo=metasploit&logoColor=white" />
+  <img src="https://img.shields.io/badge/ysoserial-991B1B?style=flat-square" />
+  <img src="https://img.shields.io/badge/ShiroAttack2-8B5CF6?style=flat-square" />
+  <img src="https://img.shields.io/badge/SearchSploit-1E293B?style=flat-square" />
+  <br/>
+  <sub>辅助工具</sub><br/>
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hashcat-4B5563?style=flat-square&logo=hashcat&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hydra-059669?style=flat-square" />
+  <img src="https://img.shields.io/badge/SecLists-24292F?style=flat-square&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/CyberChef-F59E0B?style=flat-square" />
+  <img src="https://img.shields.io/badge/GTFOBins-374151?style=flat-square" />
+  <img src="https://img.shields.io/badge/interactsh-D97706?style=flat-square" />
+</p>
 ---
 
 ### :bar_chart: GitHub Stats
