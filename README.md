@@ -39,8 +39,6 @@
 
 ---
 
----
-
 ### :bar_chart: GitHub Stats
 
 <p align="center">
