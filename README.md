@@ -145,6 +145,15 @@
   <img src="https://img.shields.io/badge/interactsh-D97706?style=flat-square" />
 </p>
 
+<p align="center">
+  <b>逆向工程 / 破解</b><br/>
+  <img src="https://img.shields.io/badge/x64dbg-1E293B?style=flat-square" />
+  <img src="https://img.shields.io/badge/Cheat_Engine-E85D04?style=flat-square" />
+  <img src="https://img.shields.io/badge/IDA_Pro-E4003A?style=flat-square" />
+  <img src="https://img.shields.io/badge/dnSpy-4F46E5?style=flat-square" />
+  <img src="https://img.shields.io/badge/VMProtect-6B21A8?style=flat-square" />
+</p>
+
 ---
 
 ### :bar_chart: GitHub Stats
