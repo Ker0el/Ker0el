@@ -152,6 +152,7 @@
   <img src="https://img.shields.io/badge/IDA_Pro-E4003A?style=flat-square" />
   <img src="https://img.shields.io/badge/dnSpy-4F46E5?style=flat-square" />
   <img src="https://img.shields.io/badge/VMProtect-6B21A8?style=flat-square" />
+  <img src="https://img.shields.io/badge/REA-10B981?style=flat-square" />
 </p>
 
 ---
