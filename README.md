@@ -2,7 +2,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=2000&color=7C8CA0&center=true&vCenter=true&width=500&lines=HI,+I'm+Star+%F0%9F%91%8B" alt="Typing SVG" />
   <br/>
   
-  <img src="https://count.getloli.com/get/@Ker0el?theme=booru-lewd" alt="views"/>
+  <img src="https://count.getloli.com/get/@Ker0el?theme=booru-lewd&prefix=1&padding=4" alt="views"/>
 </div>
 
 ---
