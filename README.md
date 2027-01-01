@@ -38,7 +38,7 @@
 
 <p align="center">
   <b>Web黑盒渗透 · SRC</b><br/>
-  <sub>抓包改包</sub><br/>
+  <sub>抓包</sub><br/>
   <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white" />
   <img src="https://img.shields.io/badge/OWASP_ZAP-00549E?style=flat-square&logo=owasp&logoColor=white" />
   <img src="https://img.shields.io/badge/mitmproxy-3B82F6?style=flat-square" />
