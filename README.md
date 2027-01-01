@@ -123,7 +123,7 @@
   <img src="https://img.shields.io/badge/Behinder-2563EB?style=flat-square" />
   <img src="https://img.shields.io/badge/Godzilla-16A34A?style=flat-square" />
   <br/>
-  <sub>内网 / 隧道</sub><br/>
+  <sub>内网</sub><br/>
   <img src="https://img.shields.io/badge/Neo--reGeorg-059669?style=flat-square" />
   <img src="https://img.shields.io/badge/suo5-0891B2?style=flat-square" />
   <img src="https://img.shields.io/badge/Chisel-6D28D9?style=flat-square" />
@@ -148,7 +148,7 @@
 </p>
 
 <p align="center">
-  <b>逆向工程 / 破解</b><br/>
+  <b>逆向破解</b><br/>
   <img src="https://img.shields.io/badge/x64dbg-1E293B?style=flat-square" />
   <img src="https://img.shields.io/badge/Cheat_Engine-E85D04?style=flat-square" />
   <img src="https://img.shields.io/badge/IDA_Pro-E4003A?style=flat-square" />
