@@ -1,6 +1,7 @@
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=2000&color=7C8CA0&center=true&vCenter=true&width=500&lines=Hello,+I'm+Star+%F0%9F%91%8B;Game+Developer" alt="Typing SVG" />
-  
+  < img src="https://github-readme-stats.vercel.app/api?username=tjsky&show_icons=true" alt="logo" height="160" align="right" style="margin: 5px; margin-bottom: 20px;" /\>
+
   <br/>
   
   <img src="https://hits.sh/github.com/Ker0el.svg?label=views&color=a0a0a0" alt="views"/>
