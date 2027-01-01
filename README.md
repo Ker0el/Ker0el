@@ -40,6 +40,7 @@
   <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white" />
   <img src="https://img.shields.io/badge/OWASP_ZAP-00549E?style=flat-square&logo=owasp&logoColor=white" />
   <img src="https://img.shields.io/badge/mitmproxy-3B82F6?style=flat-square" />
+  <img src="https://img.shields.io/badge/ProxyPin-5B5BD6?style=flat-square" />
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
   <img src="https://img.shields.io/badge/Apifox-F44A45?style=flat-square&logo=apifox&logoColor=white" />
   <img src="https://img.shields.io/badge/Reqable-4F46E5?style=flat-square" />
@@ -48,6 +49,8 @@
   <sub>信息收集</sub><br/>
   <img src="https://img.shields.io/badge/Nmap-4682B4?style=flat-square" />
   <img src="https://img.shields.io/badge/masscan-2C3E50?style=flat-square" />
+  <img src="https://img.shields.io/badge/fscan-1F2937?style=flat-square" />
+  <img src="https://img.shields.io/badge/naabu-0EA5E9?style=flat-square" />
   <img src="https://img.shields.io/badge/Shodan-E8453C?style=flat-square" />
   <img src="https://img.shields.io/badge/FOFA-1677FF?style=flat-square" />
   <img src="https://img.shields.io/badge/Hunter-D93025?style=flat-square" />
@@ -55,14 +58,19 @@
   <img src="https://img.shields.io/badge/ZoomEye-0057FF?style=flat-square" />
   <img src="https://img.shields.io/badge/OneForAll-0EA5E9?style=flat-square" />
   <img src="https://img.shields.io/badge/subfinder-2E86AB?style=flat-square" />
+  <img src="https://img.shields.io/badge/dnsx-0D9488?style=flat-square" />
   <img src="https://img.shields.io/badge/httpx-4B5563?style=flat-square" />
   <img src="https://img.shields.io/badge/Katana-7C3AED?style=flat-square" />
+  <img src="https://img.shields.io/badge/gau-2563EB?style=flat-square" />
+  <img src="https://img.shields.io/badge/waybackurls-6B7280?style=flat-square" />
   <img src="https://img.shields.io/badge/WhatWeb-6B7280?style=flat-square" />
   <img src="https://img.shields.io/badge/EHole-6F42C1?style=flat-square" />
   <img src="https://img.shields.io/badge/ARL-1F6FEB?style=flat-square" />
+  <img src="https://img.shields.io/badge/ScopeSentry-7C3AED?style=flat-square" />
   <img src="https://img.shields.io/badge/dismap-7C3AED?style=flat-square" />
   <img src="https://img.shields.io/badge/TideFinger-0E7490?style=flat-square" />
   <img src="https://img.shields.io/badge/urlfinder-0F766E?style=flat-square" />
+  <img src="https://img.shields.io/badge/LinkFinder-F59E0B?style=flat-square" />
   <img src="https://img.shields.io/badge/Phantom-E11D48?style=flat-square" />
   <br/>
   <sub>目录扫描</sub><br/>
@@ -73,6 +81,8 @@
   <img src="https://img.shields.io/badge/wfuzz-6D28D9?style=flat-square" />
   <img src="https://img.shields.io/badge/Arjun-9333EA?style=flat-square" />
   <img src="https://img.shields.io/badge/Kiterunner-7C3AED?style=flat-square" />
+  <img src="https://img.shields.io/badge/ParamSpider-9333EA?style=flat-square" />
+  <img src="https://img.shields.io/badge/x8-E11D48?style=flat-square" />
   <br/>
   <sub>漏洞扫描</sub><br/>
   <img src="https://img.shields.io/badge/Nuclei-E91E63?style=flat-square" />
@@ -92,6 +102,11 @@
   <img src="https://img.shields.io/badge/ysoserial-991B1B?style=flat-square" />
   <img src="https://img.shields.io/badge/ShiroAttack2-8B5CF6?style=flat-square" />
   <img src="https://img.shields.io/badge/SearchSploit-1E293B?style=flat-square" />
+  <img src="https://img.shields.io/badge/TscanPlus-0F766E?style=flat-square" />
+  <img src="https://img.shields.io/badge/jwt_tool-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
+  <img src="https://img.shields.io/badge/tplmap-B91C1C?style=flat-square" />
+  <img src="https://img.shields.io/badge/subjack-DC2626?style=flat-square" />
+  <img src="https://img.shields.io/badge/nomore403-F97316?style=flat-square" />
   <br/>
   <sub>辅助工具</sub><br/>
   <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" />
