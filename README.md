@@ -34,7 +34,7 @@
 
 <p align="center">
   <b>Web黑盒渗透 · SRC</b><br/>
-  <sub>抓包 / 重放</sub><br/>
+  <sub>抓包改包</sub><br/>
   <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white" />
   <img src="https://img.shields.io/badge/OWASP_ZAP-00549E?style=flat-square&logo=owasp&logoColor=white" />
   <img src="https://img.shields.io/badge/mitmproxy-3B82F6?style=flat-square" />
@@ -43,7 +43,7 @@
   <img src="https://img.shields.io/badge/Reqable-4F46E5?style=flat-square" />
   <img src="https://img.shields.io/badge/Yakit-6C4CF1?style=flat-square" />
   <br/>
-  <sub>信息收集 / 资产测绘</sub><br/>
+  <sub>信息收集</sub><br/>
   <img src="https://img.shields.io/badge/Nmap-4682B4?style=flat-square" />
   <img src="https://img.shields.io/badge/masscan-2C3E50?style=flat-square" />
   <img src="https://img.shields.io/badge/Shodan-E8453C?style=flat-square" />
@@ -63,7 +63,7 @@
   <img src="https://img.shields.io/badge/urlfinder-0F766E?style=flat-square" />
   <img src="https://img.shields.io/badge/Phantom-E11D48?style=flat-square" />
   <br/>
-  <sub>目录 / 参数</sub><br/>
+  <sub>目录扫描</sub><br/>
   <img src="https://img.shields.io/badge/ffuf-7C3AED?style=flat-square" />
   <img src="https://img.shields.io/badge/dirsearch-0B7285?style=flat-square" />
   <img src="https://img.shields.io/badge/gobuster-0F766E?style=flat-square" />
@@ -72,7 +72,7 @@
   <img src="https://img.shields.io/badge/Arjun-9333EA?style=flat-square" />
   <img src="https://img.shields.io/badge/Kiterunner-7C3AED?style=flat-square" />
   <br/>
-  <sub>漏洞扫描 / 利用</sub><br/>
+  <sub>漏洞扫描</sub><br/>
   <img src="https://img.shields.io/badge/Nuclei-E91E63?style=flat-square" />
   <img src="https://img.shields.io/badge/Xray-0EA5E9?style=flat-square" />
   <img src="https://img.shields.io/badge/Wapiti-0D9488?style=flat-square" />
