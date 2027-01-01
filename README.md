@@ -141,7 +141,7 @@
   <img src="https://img.shields.io/badge/GTFOBins-374151?style=flat-square" />
   <img src="https://img.shields.io/badge/PayloadsAllTheThings-F59E0B?style=flat-square" />
   <img src="https://img.shields.io/badge/vulhub-1E40AF?style=flat-square" />
-  <img src="https://img.shields.io/badge/PoC--in--GitHub-111827?style=flat-square" />
+  <img src="https://img.shields.io/badge/PoC--in--GitHub-8250DF?style=flat-square" />
   <img src="https://img.shields.io/badge/interactsh-D97706?style=flat-square" />
 </p>
 
