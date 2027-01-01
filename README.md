@@ -21,12 +21,20 @@
 ### :bar_chart: GitHub Stats
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Ker0el&show_icons=true&theme=tokyonight&hide_border=true&locale=zh-cn" alt="GitHub Stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ker0el&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&locale=zh-cn" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ker0el&theme=tokyonight" alt="Profile Details" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ker0el&theme=tokyonight" alt="Repos per Language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Ker0el&theme=tokyonight" alt="Most Commit Language" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Ker0el&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ker0el&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
 </p>
 
 ---
@@ -60,32 +68,14 @@
 
 ### :star2: Featured Projects
 
-<table align="center">
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/Ker0el/UnrealEngine-Chinese"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ker0el&repo=UnrealEngine-Chinese&theme=tokyonight&hide_border=true" alt="UnrealEngine-Chinese" /></a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/Ker0el/StarryVT"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ker0el&repo=StarryVT&theme=tokyonight&hide_border=true" alt="StarryVT" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/Ker0el/qqt-bun6"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ker0el&repo=qqt-bun6&theme=tokyonight&hide_border=true" alt="qqt-bun6" /></a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/Ker0el/Houdini-zh"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ker0el&repo=Houdini-zh&theme=tokyonight&hide_border=true" alt="Houdini-zh" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/Ker0el/StarRain-UE-Plugin"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ker0el&repo=StarRain-UE-Plugin&theme=tokyonight&hide_border=true" alt="StarRain-UE-Plugin" /></a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/Ker0el/Materialize-CN"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ker0el&repo=Materialize-CN&theme=tokyonight&hide_border=true" alt="Materialize-CN" /></a>
-    </td>
-  </tr>
-</table>
+| Project | Description |
+| :--- | :--- |
+| **[UnrealEngine-Chinese](https://github.com/Ker0el/UnrealEngine-Chinese)** <br/> <img src="https://img.shields.io/github/stars/Ker0el/UnrealEngine-Chinese?style=flat-square&color=a0a0a0&logo=github" /> <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" /> | 虚幻引擎 5.0–5.9 编辑器中文汉化插件，蓝图 / 材质 / Niagara 节点与界面中文化，支持中英切换与双语搜索 |
+| **[StarryVT](https://github.com/Ker0el/StarryVT)** <br/> <img src="https://img.shields.io/github/stars/Ker0el/StarryVT?style=flat-square&color=a0a0a0&logo=github" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> | 星译 · AI 视频翻译工具：视频转中文字幕 + AI 中文配音 + 烧录成片，支持 MCP 调用 |
+| **[qqt-bun6](https://github.com/Ker0el/qqt-bun6)** <br/> <img src="https://img.shields.io/github/stars/Ker0el/qqt-bun6?style=flat-square&color=a0a0a0&logo=github" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /> | QQ堂 · 星空复刻版 —— 浏览器直接玩的网页版，支持 2–8 人实时联机 |
+| **[Houdini-zh](https://github.com/Ker0el/Houdini-zh)** <br/> <img src="https://img.shields.io/github/stars/Ker0el/Houdini-zh?style=flat-square&color=a0a0a0&logo=github" /> | Houdini 22 界面文案中英对照词条库（46,812 条） |
+| **[StarRain-UE-Plugin](https://github.com/Ker0el/StarRain-UE-Plugin)** <br/> <img src="https://img.shields.io/github/stars/Ker0el/StarRain-UE-Plugin?style=flat-square&color=a0a0a0&logo=github" /> <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" /> | 星雨 · UE5 物理散布与场景布局插件，让物体自然坠落、碰撞、堆叠 |
+| **[Materialize-CN](https://github.com/Ker0el/Materialize-CN)** <br/> <img src="https://img.shields.io/github/stars/Ker0el/Materialize-CN?style=flat-square&color=a0a0a0&logo=github" /> | Materialize 1.78 简体中文汉化补丁，不修改原程序任何文件 |
 
 ---
 
