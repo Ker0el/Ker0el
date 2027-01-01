@@ -30,4 +30,4 @@
 
 ---
 
-<!-- QUOTE:START --><div align="center"><i>「你的选择是做或不做，但不做就永远不会有机会」</i></div><!-- QUOTE:END -->
+<!-- QUOTE:START --><div align="center"><i>「不管对什么事情都不能有先入为主的观念」</i></div><!-- QUOTE:END -->
