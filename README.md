@@ -113,6 +113,8 @@
   <img src="https://img.shields.io/badge/nomore403-F97316?style=flat-square" />
   <img src="https://img.shields.io/badge/pocsuite3-0891B2?style=flat-square" />
   <img src="https://img.shields.io/badge/afrog-D946EF?style=flat-square" />
+  <img src="https://img.shields.io/badge/vulmap-C2410C?style=flat-square" />
+  <img src="https://img.shields.io/badge/CVEMap-334155?style=flat-square" />
   <br/>
   <sub>后渗透 / WebShell</sub><br/>
   <img src="https://img.shields.io/badge/AntSword-F05033?style=flat-square" />
