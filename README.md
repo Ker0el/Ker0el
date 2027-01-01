@@ -111,6 +111,8 @@
   <img src="https://img.shields.io/badge/tplmap-B91C1C?style=flat-square" />
   <img src="https://img.shields.io/badge/subjack-DC2626?style=flat-square" />
   <img src="https://img.shields.io/badge/nomore403-F97316?style=flat-square" />
+  <img src="https://img.shields.io/badge/pocsuite3-0891B2?style=flat-square" />
+  <img src="https://img.shields.io/badge/afrog-D946EF?style=flat-square" />
   <br/>
   <sub>后渗透 / WebShell</sub><br/>
   <img src="https://img.shields.io/badge/AntSword-F05033?style=flat-square" />
@@ -118,7 +120,7 @@
   <img src="https://img.shields.io/badge/Godzilla-16A34A?style=flat-square" />
   <br/>
   <sub>内网 / 隧道</sub><br/>
-  <img src="https://img.shields.io/badge/Neo-reGeorg-059669?style=flat-square" />
+  <img src="https://img.shields.io/badge/Neo--reGeorg-059669?style=flat-square" />
   <img src="https://img.shields.io/badge/suo5-0891B2?style=flat-square" />
   <img src="https://img.shields.io/badge/Chisel-6D28D9?style=flat-square" />
   <img src="https://img.shields.io/badge/Impacket-1F2937?style=flat-square" />
@@ -136,6 +138,8 @@
   <img src="https://img.shields.io/badge/CyberChef-F59E0B?style=flat-square" />
   <img src="https://img.shields.io/badge/GTFOBins-374151?style=flat-square" />
   <img src="https://img.shields.io/badge/PayloadsAllTheThings-F59E0B?style=flat-square" />
+  <img src="https://img.shields.io/badge/vulhub-1E40AF?style=flat-square" />
+  <img src="https://img.shields.io/badge/PoC--in--GitHub-111827?style=flat-square" />
   <img src="https://img.shields.io/badge/interactsh-D97706?style=flat-square" />
 </p>
 
