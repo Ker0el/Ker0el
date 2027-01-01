@@ -52,9 +52,8 @@
 
 ### Latest Blog Posts
 
-< !-- BLOG-POST-LIST:START -->
-
-< !-- BLOG-POST-LIST:END -->
+BLOG-POST-LIST:START
+BLOG-POST-LIST:END
 
 
 <!-- QUOTE:START --><div align="center"><i>「不管对什么事情都不能有先入为主的观念」</i></div><!-- QUOTE:END -->
