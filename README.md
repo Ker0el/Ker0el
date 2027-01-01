@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f172a,50:1e293b,100:334155&amp;height=150&amp;section=header&amp;text=Star&amp;fontSize=40&amp;fontColor=f1f5f9&amp;fontAlignY=40&amp;desc=Game%20Developer%20%C2%B7%20Reverse%20Engineer%20%C2%B7%20Web%20Security&amp;descAlignY=60&amp;descSize=15&amp;descColor=94a3b8" />
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:f8fafc,50:e2e8f0,100:cbd5e1&amp;height=150&amp;section=header&amp;text=Star&amp;fontSize=40&amp;fontColor=1e293b&amp;fontAlignY=40&amp;desc=Game%20Developer%20%C2%B7%20Reverse%20Engineer%20%C2%B7%20Web%20Security&amp;descAlignY=60&amp;descSize=15&amp;descColor=475569" />
-    <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f172a,50:1e293b,100:334155&amp;height=150&amp;section=header&amp;text=Star&amp;fontSize=40&amp;fontColor=f1f5f9&amp;fontAlignY=40&amp;desc=Game%20Developer%20%C2%B7%20Reverse%20Engineer%20%C2%B7%20Web%20Security&amp;descAlignY=60&amp;descSize=15&amp;descColor=94a3b8" alt="Star" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f172a%2C50:1e293b%2C100:334155&amp;height=150&amp;section=header&amp;text=Star&amp;fontSize=40&amp;fontColor=f1f5f9&amp;fontAlignY=40&amp;desc=Game%20Developer%20%C2%B7%20Reverse%20Engineer%20%C2%B7%20Web%20Security&amp;descAlignY=60&amp;descSize=15&amp;descColor=94a3b8" />
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:f8fafc%2C50:e2e8f0%2C100:cbd5e1&amp;height=150&amp;section=header&amp;text=Star&amp;fontSize=40&amp;fontColor=1e293b&amp;fontAlignY=40&amp;desc=Game%20Developer%20%C2%B7%20Reverse%20Engineer%20%C2%B7%20Web%20Security&amp;descAlignY=60&amp;descSize=15&amp;descColor=475569" />
+    <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f172a%2C50:1e293b%2C100:334155&amp;height=150&amp;section=header&amp;text=Star&amp;fontSize=40&amp;fontColor=f1f5f9&amp;fontAlignY=40&amp;desc=Game%20Developer%20%C2%B7%20Reverse%20Engineer%20%C2%B7%20Web%20Security&amp;descAlignY=60&amp;descSize=15&amp;descColor=94a3b8" alt="Star" />
   </picture>
 </p>
 
@@ -46,8 +46,8 @@ I build games and tools, take software apart to see how it works, and hunt for w
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f172a,50:1e293b,100:334155&amp;height=100&amp;section=footer" />
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:f8fafc,50:e2e8f0,100:cbd5e1&amp;height=100&amp;section=footer" />
-    <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f172a,50:1e293b,100:334155&amp;height=100&amp;section=footer" alt="" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f172a%2C50:1e293b%2C100:334155&amp;height=100&amp;section=footer" />
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:f8fafc%2C50:e2e8f0%2C100:cbd5e1&amp;height=100&amp;section=footer" />
+    <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f172a%2C50:1e293b%2C100:334155&amp;height=100&amp;section=footer" alt="" />
   </picture>
 </p>
