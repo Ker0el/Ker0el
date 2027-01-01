@@ -57,6 +57,7 @@
   <img src="https://img.shields.io/badge/Quake-00A870?style=flat-square" />
   <img src="https://img.shields.io/badge/ZoomEye-0057FF?style=flat-square" />
   <img src="https://img.shields.io/badge/OneForAll-0EA5E9?style=flat-square" />
+  <img src="https://img.shields.io/badge/Amass-4F46E5?style=flat-square" />
   <img src="https://img.shields.io/badge/subfinder-2E86AB?style=flat-square" />
   <img src="https://img.shields.io/badge/dnsx-0D9488?style=flat-square" />
   <img src="https://img.shields.io/badge/httpx-4B5563?style=flat-square" />
@@ -72,6 +73,9 @@
   <img src="https://img.shields.io/badge/urlfinder-0F766E?style=flat-square" />
   <img src="https://img.shields.io/badge/LinkFinder-F59E0B?style=flat-square" />
   <img src="https://img.shields.io/badge/Phantom-E11D48?style=flat-square" />
+  <img src="https://img.shields.io/badge/theHarvester-0F766E?style=flat-square" />
+  <img src="https://img.shields.io/badge/BBOT-7C3AED?style=flat-square" />
+  <img src="https://img.shields.io/badge/gitleaks-D93025?style=flat-square" />
   <br/>
   <sub>目录扫描</sub><br/>
   <img src="https://img.shields.io/badge/ffuf-7C3AED?style=flat-square" />
@@ -113,6 +117,16 @@
   <img src="https://img.shields.io/badge/Behinder-2563EB?style=flat-square" />
   <img src="https://img.shields.io/badge/Godzilla-16A34A?style=flat-square" />
   <br/>
+  <sub>内网 / 隧道</sub><br/>
+  <img src="https://img.shields.io/badge/Neo-reGeorg-059669?style=flat-square" />
+  <img src="https://img.shields.io/badge/suo5-0891B2?style=flat-square" />
+  <img src="https://img.shields.io/badge/Chisel-6D28D9?style=flat-square" />
+  <img src="https://img.shields.io/badge/Impacket-1F2937?style=flat-square" />
+  <img src="https://img.shields.io/badge/Mimikatz-DC2626?style=flat-square" />
+  <img src="https://img.shields.io/badge/NetExec-2563EB?style=flat-square" />
+  <img src="https://img.shields.io/badge/BloodHound-B91C1C?style=flat-square" />
+  <img src="https://img.shields.io/badge/Sliver-475569?style=flat-square" />
+  <br/>
   <sub>辅助工具</sub><br/>
   <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" />
   <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" />
@@ -121,6 +135,7 @@
   <img src="https://img.shields.io/badge/SecLists-24292F?style=flat-square&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/CyberChef-F59E0B?style=flat-square" />
   <img src="https://img.shields.io/badge/GTFOBins-374151?style=flat-square" />
+  <img src="https://img.shields.io/badge/PayloadsAllTheThings-F59E0B?style=flat-square" />
   <img src="https://img.shields.io/badge/interactsh-D97706?style=flat-square" />
 </p>
 
